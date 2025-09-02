@@ -1,0 +1,265 @@
+.countainer{
+    width: 90%;
+    margin: 0 auto;
+    padding: 3%;
+}
+
+
+
+
+
+
+.b-contact{
+padding: 55px;  
+}
+
+.b-lg{
+    width: 22%;
+    padding: 3%;
+    color: #285E67;
+}
+
+.b-img-nav{
+    display: flex;
+    justify-content: space-between;
+}
+.b-contact nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    padding-top: 8%;
+}
+
+
+
+.menu{
+    display: none;
+    width: 10%;
+
+}
+
+
+
+
+
+
+.begin{
+    background-color: white;
+    text-align: center;
+   
+
+}
+
+
+
+
+.begin h1{
+font-style:bold;
+font-size: 62px;
+}
+
+.begin button{
+
+    width: 164px;
+    padding: 10px;
+    border-radius: 40px;
+    background-color: #285E67;
+    color: aliceblue;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 21.33px;
+    
+    line-height: 24px;
+ 
+    text-align: center;
+}
+
+.b-img{
+        margin-top: 25px;
+}
+
+.wellbeing{
+background-color: #F4F4F4;
+display: flex;
+
+margin-top: 10%;
+
+}
+.text{
+    margin-top: 108px;
+   
+}
+
+
+.blue-leave{
+
+    display: flex;
+    gap: 100px;
+    margin-top: 50px;
+        
+}
+
+.blue-leave img{
+    margin: 20px;
+}
+
+
+
+.youga{
+bottom: 0%;
+padding: 11%;
+padding-bottom: 0%;
+
+}
+
+.hand{
+border-radius: 2%;
+}
+
+.organic{
+background-color: #ffffff;
+margin-top: 10%;
+
+}
+
+.flower{
+    display: flex;
+    margin-top: 30px;
+}
+.flower p{
+        margin-left: 10px;
+}
+
+
+.fruit{
+background-color: #F4F4F4;
+border-radius: 31px;
+
+margin-top: 2%;
+width: 100%;
+align-items: center;
+justify-content: center;
+}
+
+.f-text{
+        margin-left: 100px;
+}
+
+.f-text h1{ 
+font-family: Poppins;
+font-style: SemiBold;
+font-size: 50px;
+}
+
+.fruit img{
+padding: 20px;
+width: 30%;
+}
+
+.pink-leave{
+display: flex;
+padding-top: 44px;
+}
+
+
+.end{
+text-align: center;
+margin-top: 10%;
+
+
+
+}
+.end-text{
+    background-image: url(/home/unrwa102/Desktop/figma/assets/forest.jpg);
+    border: 50px;
+       padding: 20%;
+   background-size: cover;
+  background-position: center; 
+  
+color: #F4F4F4;
+position: relative;
+
+}
+
+.flower-end{
+background-color: #FCE2D7;
+}
+
+.end-flower{
+    width: 90%;
+    
+}
+
+.end-text button{
+
+    background-color: transparent;
+    border-radius: 40px;
+    padding: 10px;
+    color: #F4F4F4;
+    border-color: #F4F4F4;
+    width: 164px;
+
+}
+
+
+.contact{
+background-color: #285E67;
+margin-top: 10%;
+color: #F4F4F4;
+padding: 55px;
+/* justify-content: space-between; */
+    
+}
+.lg{
+    width: 15%;
+    padding: 3%;
+}
+.img-nav{
+    display: flex;
+    justify-content: space-between;
+}
+.contact nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    padding-top: 8%;
+/* float: right; */
+}
+
+@media screen and (max-width: 480px)   {
+      .youga {
+            display: none;
+            width: 0%;
+  }
+
+  .menu{
+    display: flex;
+    width: 20%;
+  }
+
+  .b-contact nav ul{
+    display: none;
+  }
+
+  .b-lg{
+    width: 35%;
+    padding: 0%;
+    color: #285E67;
+}
+
+
+.b-contact{
+        padding: 30px;
+}
+
+  .begin h1{
+font-size: 41px;
+}  
+
+.b-img .jar{
+margin-top: inherit;
+
+}
+}
+
